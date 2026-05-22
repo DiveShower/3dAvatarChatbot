@@ -1,0 +1,8 @@
+{
+  "name": "VectorMind Avatar Chat",
+  "description": "An AI-powered vector calculator chat featuring an interactive animated avatar with voice synthesis and document context capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
